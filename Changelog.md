@@ -1,5 +1,3 @@
-Changelog
-
 2023/3/3
 =========================
 - Removed direnv requirement
