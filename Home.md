@@ -1,4 +1,6 @@
-Changes for latest version (2023/3/3)
+Changelog
+
+2023/3/3
 =========================
 - Removed direnv requirement
 - Updated installation and configuation scripts and files to allow a streamlined installation
