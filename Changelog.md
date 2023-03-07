@@ -1,4 +1,9 @@
-2023/3/3
+2023/03/07
+=========================
+- Major changes to fix bugs in paths that were overwrited during install (eg, MODULEPATH, others)
+- Added group level installation option
+
+2023/03/03
 =========================
 - Removed direnv requirement. The .env exports are now loaded via a source ~/.bashrc. 
 - Updated installation and configuation scripts and files to allow a streamlined installation
